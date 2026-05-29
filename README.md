@@ -4,6 +4,8 @@ ProofQuay turns a field incident into a verifiable evidence packet. The packet i
 
 Live app: https://proofquay.veithly.workers.dev
 
+Source repo: https://github.com/veithly/proofquay
+
 Production smoke receipt: https://proofquay.veithly.workers.dev/app/proofs/RF-OwcN7e71tZNXDZHfYrSPKbqhXOVJiJfkgH9oSurg
 
 ## What It Does
