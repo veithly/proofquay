@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "proofquay",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXT_PUBLIC_APP_URL": "https://proofquay.workers.dev",
+    "TATUM_SUI_RPC_URL": "https://sui-testnet.gateway.tatum.io",
+    "WALRUS_PUBLISHER_URL": "https://publisher.walrus-testnet.walrus.space",
+    "WALRUS_AGGREGATOR_URL": "https://aggregator.walrus-testnet.walrus.space",
+    "NEXT_PRIVATE_MINIMAL_MODE": "1"
+  }
+}

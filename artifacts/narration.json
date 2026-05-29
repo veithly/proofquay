@@ -1,0 +1,79 @@
+{
+  "$schema": "narration.v1",
+  "language": "en",
+  "voice": "stepfun:stepaudio-2.5-tts:cixingnansheng",
+  "instruction": "Confident, calm hackathon narration. Native English pronunciation for ProofQuay, Tatum, Walrus, and Sui. Slightly slower than chat.",
+  "status": "blocked-waiting-for-STEP_API_KEY",
+  "scenes": [
+    {
+      "id": "01-hook",
+      "title": "Hook",
+      "text": "A field incident changes the moment people retell it. ProofQuay seals the first packet before the record drifts.",
+      "audio_path": "pitch/audio/01-hook.mp3",
+      "duration_ms": null,
+      "focus": [
+        {
+          "at_ms": 3000,
+          "selector": "h1",
+          "mode": "marker_sweep"
+        }
+      ]
+    },
+    {
+      "id": "02-proof-desk",
+      "title": "Proof desk",
+      "text": "The operator reviews the packet, changes one evidence line, and stores the canonical manifest on Walrus.",
+      "audio_path": "pitch/audio/02-proof-desk.mp3",
+      "duration_ms": null,
+      "focus": [
+        {
+          "at_ms": 5000,
+          "selector": "[data-hero-composition='incident evidence desk']",
+          "mode": "component_lift"
+        }
+      ]
+    },
+    {
+      "id": "03-seal",
+      "title": "Seal",
+      "text": "One click returns the Walrus blob id, the Sui Blob object id, and a Tatum checkpoint.",
+      "audio_path": "pitch/audio/03-seal.mp3",
+      "duration_ms": null,
+      "focus": [
+        {
+          "at_ms": 6000,
+          "selector": "text=Packet sealed",
+          "mode": "component_lift"
+        }
+      ]
+    },
+    {
+      "id": "04-receipt",
+      "title": "Public receipt",
+      "text": "The receipt route reads the stored manifest back from the Walrus aggregator by blob id.",
+      "audio_path": "pitch/audio/04-receipt.mp3",
+      "duration_ms": null,
+      "focus": [
+        {
+          "at_ms": 4000,
+          "selector": "text=Evidence manifest",
+          "mode": "component_lift"
+        }
+      ]
+    },
+    {
+      "id": "05-ask",
+      "title": "Ask",
+      "text": "Open the live URL, seal the first packet, and inspect the production receipt.",
+      "audio_path": "pitch/audio/05-ask.mp3",
+      "duration_ms": null,
+      "focus": [
+        {
+          "at_ms": 3000,
+          "selector": "text=ProofQuay",
+          "mode": "marker_sweep"
+        }
+      ]
+    }
+  ]
+}
